@@ -13,3 +13,7 @@ __pycache__/
 .DS_Store
 *.pth
 checkpoints/
+!results/
+!results_v1/
+!results_v2/
+!results_v3/
