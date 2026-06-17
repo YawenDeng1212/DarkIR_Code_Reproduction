@@ -1,0 +1,14 @@
+output/
+output_lol/
+output_lol_v2/
+output_lol_v3/
+enhanced/
+enhanced_lol/
+enhanced_lol_v2/
+enhanced_lol_v3/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+*.pth
+checkpoints/
