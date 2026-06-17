@@ -6,6 +6,7 @@ enhanced/
 enhanced_lol/
 enhanced_lol_v2/
 enhanced_lol_v3/
+*.png
 data/
 __pycache__/
 *.pyc
